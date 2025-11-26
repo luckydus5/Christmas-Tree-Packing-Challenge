@@ -1,0 +1,45 @@
+# cSpell Configuration
+# Add words to ignore spell checking
+
+version: "0.2"
+language: "en"
+
+# Technical terms and packages
+words:
+  - numpy
+  - pandas
+  - scipy
+  - shapely
+  - matplotlib
+  - seaborn
+  - numba
+  - kaggle
+  - yaml
+  - tqdm
+  - pytest
+  - pyplot
+  - kdtree
+  - rtree
+  - nlopt
+  - ipynb
+  - pwsh
+  - venv
+  - Dockerfile
+  - gitignore
+  - dockerignore
+  - fontsize
+  - fontweight
+  - markersize
+  - linewidth
+  - edgecolor
+  - facecolor
+  - figsize
+  - docstrings
+
+# Project specific
+  - bbox
+  - algo
+  - idx
+  
+# Allow camelCase
+allowCompoundWords: true

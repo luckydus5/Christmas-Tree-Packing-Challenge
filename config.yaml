@@ -1,0 +1,55 @@
+# Christmas Tree Packing Configuration
+
+# Tree geometry parameters
+tree:
+  # Tree dimensions (in arbitrary units)
+  trunk_width: 0.05
+  trunk_height: 0.1
+  canopy_base_width: 0.4
+  canopy_height: 0.6
+  
+# Optimization parameters
+optimization:
+  # Global settings
+  random_seed: 42
+  max_coordinate: 100.0  # Match competition constraints
+  
+  # Greedy baseline
+  greedy:
+    ordering_strategies: ["largest_first", "random", "boundary_first"]
+    num_random_restarts: 10
+    
+  # Simulated Annealing
+  simulated_annealing:
+    initial_temperature: 10.0
+    cooling_rate: 0.95
+    iterations_per_temp: 100
+    min_temperature: 0.01
+    max_iterations: 50000
+    
+  # Local search
+  local_search:
+    max_iterations: 1000
+    translation_step: 0.01
+    rotation_step: 5.0  # degrees
+    
+  # Time budgets per n-range (seconds)
+  time_budgets:
+    small: 300    # n=1-10
+    medium: 120   # n=11-60
+    large: 60     # n=61-200
+
+# Submission settings
+submission:
+  prefix: "s"
+  precision: 6
+  
+# Parallelization
+parallel:
+  num_workers: -1  # -1 for all CPUs
+  
+# Experiment tracking
+experiments:
+  output_dir: "experiments"
+  save_plots: true
+  save_metrics: true

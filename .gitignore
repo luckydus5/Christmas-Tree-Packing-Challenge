@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Experiments and outputs
+experiments/
+outputs/
+submissions/*.csv
+!sample_submission.csv
+
+# IDE
+.vscode/
+!.vscode/settings.json
+!.vscode/README.md
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Cache
+.pytest_cache/
+.numba_cache/
+
+# Temporary files
+temp_*.csv
+*.tmp
